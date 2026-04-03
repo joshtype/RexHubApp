@@ -1,0 +1,58 @@
+project:
+  id: P000
+  name: RexHub Example Project
+  date_created: 2026-04-03
+  mgr_or_owner: Joshua Gregory
+  team:
+    - Jaquelin Fraire
+    - Ananya Jha
+    - Eric Jones
+  risks:
+    - id: R01
+      descr: Lack of stakeholder engagement.
+      impact: High
+      status: Open
+    - id: R02
+      descr: Changing scope and/or requirements.
+      impact: High
+      status: Open
+    - id: R03
+      descr: Estimated costs do not align with budget.
+      impact: Medium
+      status: Mitigated
+  f_reqs:
+    - id: FR01
+      descr: System must include user authentication and role management.
+      is_validated: false
+    - id: FR02
+      descr: System must use locally stored files for project data CRUD operations.
+      is_validated: false
+    - id: FR03
+      descr: System must display id, description, impact, and status for up to 30 risks.
+      is_validated: false
+  nf_reqs:
+    - id: NFR01
+      descr: System must use consistent branding and theming across UI.
+      is_validated: true
+    - id: NFR02
+      descr: Query response time must be under 200ms for typical workloads.
+      is_validated: false
+    - id: NFR03
+      descr: System must use YAML for locally stored files.
+      is_validated: true
+  daily_effort:
+    - date: 2026-04-01
+      domain: requirements analysis
+      hours: 1
+    - date: 2026-04-01
+      domain: planning
+      hours: 1
+    - date: 2026-04-01
+      domain: design
+      hours: 2
+    - date: 2026-04-01
+      domain: implementation
+      hours: 5
+    - date: 2026-04-01
+      domain: testing
+      hours: 1
