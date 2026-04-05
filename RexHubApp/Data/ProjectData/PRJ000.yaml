@@ -1,0 +1,79 @@
+project:
+  id: PRJ000
+  name: RexHub Example
+  descr: Example project using RexHub for demonstration project data. Delete or edit as needed.
+  date_created: 2026-03-22
+  manager: Joshua Gregory
+  team:
+    - Jaquelin Fraire
+    - Ananya Jha
+    - Eric Jones
+  risks:
+    - id: R01
+      descr: Changing scope due to added or modified product requirements.
+      impact: High
+      status: Mitigated
+    - id: R02
+      desccr: Inadequate planning leading to missed deadlinees.
+      impact: High
+      status: Open
+    - id: R03
+      descr: Poorly enforced change control processes.
+      impact: Medium
+      status: Mitigated
+    - id: R04
+      descr: Estimated costs do not align with budget.
+      impact: Low
+      status: Open
+    - id: R05
+      descr: Minor misalignments of displayed elements between forms.
+      impact: Low
+      status: Open
+  f_reqs:
+    - id: FR01
+      descr: System data store must be entirely local with no network or cloud dependencies.
+      is_validated: false
+    - id: FR02
+      descr: System must allow CRUD operations for projects.
+      is_validated: false
+    - id: FR03
+      descr: System must allow CRUD operations for project risks.
+      is_validated: false
+    - id: FR04
+      descr: System must allow CRUD operations for functional and nonfunctional requirements.
+      is_validated: false
+    - id: FR05
+      descr: System must allow users to log daily effort in person-hours for project domains.
+      is_validated: false
+  nf_reqs:
+    - id: NFR01
+      descr: System must be developed in C# using WinForms with .NET 8.0 or later support.
+      is_validated: true
+    - id: NFR02
+      descr: System must implement YAML for user-generated project data storage.  
+      is_validated: false
+    - id: NFR03
+      descr: System GUI must be designed following best practices for usability and accessibility.
+      is_validated: false
+    - id: NFR04
+      descr: System must be designed with extensibility in mind to accommodate future requirements and features.
+      is_validated: false
+    - id: NFR05
+      descr: System must achieve 99% uptime reliability.
+      is_validated: false
+  daily_effort:
+    - date: 2026-04-01
+      domain: requirements analysis
+      hours: 1
+    - date: 2026-04-01
+      domain: planning
+      hours: 1
+    - date: 2026-04-01
+      domain: design
+      hours: 2
+    - date: 2026-04-01
+      domain: implementation
+      hours: 5
+    - date: 2026-04-01
+      domain: testing
+      hours: 1

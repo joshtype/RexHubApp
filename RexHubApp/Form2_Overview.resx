@@ -124,7 +124,7 @@
   <data name="pic_banner.Image" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
     <value>
         iVBORw0KGgoAAAANSUhEUgAABPAAAACvCAIAAAD8NrdlAAAABGdBTUEAALGPC/xhBQAAAAlwSFlzAAAO
-        wgAADsIBFShKgAAA/7JJREFUeF7snQWYG1eWtm+xmJlZalaDmtFtu91stmNmjO0wmjGJndiJwzSZTDIz
+        vQAADr0BR/uQrQAA/7JJREFUeF7snQWYG1eWtm+xmJlZalaDmtFtu91stmNmjO0wmjGJndiJwzSZTDIz
         mTCDE4eZmcGJGeOYm/Q/55Yky91JdnZ3dsfZ/37PGY+6WiqVSmrlvnXO+Q5C/1+KEv9HcYjmEAU3ORpv
         pDnE8rCdoVkKsQhx8FuaQhxNSSn4ieURzYh7QDTcn5ZAIA7uLO6Whl+xiOFgI8vCw5PbGfG38P8CDhbf
         FgOOKBlJ0afGqXf6Z+KUh7MIwcvCQVPiDv+5ffbZkAgWXinL4BD3LD5L78MmIiI6HUX+TomIiIiIiIiI
@@ -1570,16 +1570,7 @@
         SUVORK5CYII=
 </value>
   </data>
-  <metadata name="lbl_activeHeader.Locked" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
-    <value>True</value>
-  </metadata>
   <metadata name="lbl_activeNumber.Locked" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
-    <value>True</value>
-  </metadata>
-  <metadata name="pnl_activeHeader.Locked" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
-    <value>True</value>
-  </metadata>
-  <metadata name="pnl_activeHeader.Locked" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
     <value>True</value>
   </metadata>
   <metadata name="lbl_activeNumber.Locked" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
@@ -1594,7 +1585,7 @@
   <metadata name="lbl_date.Locked" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
     <value>True</value>
   </metadata>
-  <metadata name="lbl_ID.Locked" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+  <metadata name="lbl_Id.Locked" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
     <value>True</value>
   </metadata>
   <data name="$this.Icon" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">

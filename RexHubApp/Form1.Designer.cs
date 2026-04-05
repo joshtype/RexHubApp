@@ -34,8 +34,8 @@
             lbl_user = new Label();
             lbl_pass = new Label();
             lbl_subtitle = new Label();
-            button1 = new Button();
-            button2 = new Button();
+            btn_login = new Button();
+            btn_clear = new Button();
             SuspendLayout();
             // 
             // text_user
@@ -89,25 +89,27 @@
             lbl_subtitle.TabIndex = 4;
             lbl_subtitle.Text = "Project Manager System";
             // 
-            // button1
+            // btn_login
             // 
-            button1.Font = new Font("Segoe UI", 13.8F, FontStyle.Regular, GraphicsUnit.Point, 0);
-            button1.Location = new Point(974, 666);
-            button1.Name = "button1";
-            button1.Size = new Size(104, 39);
-            button1.TabIndex = 5;
-            button1.Text = "Login";
-            button1.UseVisualStyleBackColor = true;
+            btn_login.Font = new Font("Segoe UI", 13.8F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            btn_login.Location = new Point(974, 666);
+            btn_login.Name = "btn_login";
+            btn_login.Size = new Size(104, 39);
+            btn_login.TabIndex = 5;
+            btn_login.Text = "Login";
+            btn_login.UseVisualStyleBackColor = true;
+            btn_login.Click += btn_login_Click;
             // 
-            // button2
+            // btn_clear
             // 
-            button2.Font = new Font("Segoe UI", 13.8F, FontStyle.Regular, GraphicsUnit.Point, 0);
-            button2.Location = new Point(848, 667);
-            button2.Name = "button2";
-            button2.Size = new Size(99, 38);
-            button2.TabIndex = 6;
-            button2.Text = "Clear";
-            button2.UseVisualStyleBackColor = true;
+            btn_clear.Font = new Font("Segoe UI", 13.8F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            btn_clear.Location = new Point(848, 667);
+            btn_clear.Name = "btn_clear";
+            btn_clear.Size = new Size(99, 38);
+            btn_clear.TabIndex = 6;
+            btn_clear.Text = "Clear";
+            btn_clear.UseVisualStyleBackColor = true;
+            btn_clear.Click += btn_clear_Click;
             // 
             // Form1_Login
             // 
@@ -116,8 +118,8 @@
             BackgroundImage = (Image)resources.GetObject("$this.BackgroundImage");
             BackgroundImageLayout = ImageLayout.Stretch;
             ClientSize = new Size(1262, 753);
-            Controls.Add(button2);
-            Controls.Add(button1);
+            Controls.Add(btn_clear);
+            Controls.Add(btn_login);
             Controls.Add(lbl_subtitle);
             Controls.Add(lbl_pass);
             Controls.Add(lbl_user);
@@ -137,7 +139,7 @@
         private Label lbl_user;
         private Label lbl_pass;
         private Label lbl_subtitle;
-        private Button button1;
-        private Button button2;
+        private Button btn_login;
+        private Button btn_clear;
     }
 }

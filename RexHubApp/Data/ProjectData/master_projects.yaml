@@ -1,0 +1,5 @@
+projects:
+    - id: PRJ000
+    - name: "RexHub Example"
+    - descr: "Example project using RexHub for demonstration project data. Delete or modify as needed."
+    - date_created: 2026-03-22
